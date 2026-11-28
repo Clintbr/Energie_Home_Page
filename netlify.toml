@@ -1,0 +1,29 @@
+[build]
+  publish = "dist"
+  command = "npm run build"
+
+# Redirect www to apex domain https://energie360.de
+[[redirects]]
+  from = "https://www.energie360.de/*"
+  to = "https://energie360.de/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.energie360.de/*"
+  to = "https://energie360.de/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://energie360.de/*"
+  to = "https://energie360.de/:splat"
+  status = 301
+  force = true
+
+# Redirect index.html to /
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true

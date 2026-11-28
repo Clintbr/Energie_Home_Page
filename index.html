@@ -1,0 +1,561 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ENERGIE360 — Präzise Energieberatung für moderne Gebäude</title>
+  <meta name="description" content="ENERGIE360 bietet zertifizierte Energieberatung: Energieausweis, iSFP, Fördermittelberatung, Baubegleitung, Heizlastberechnung und Kaufberatung.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="/logo.svg">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico?v=2">
+  <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico?v=2">
+  <link rel="stylesheet" href="./css/styles.css">
+  <script>(function(){var t=localStorage.getItem("energie360-theme");if(t==="light"||(!t&&window.matchMedia("(prefers-color-scheme: light)").matches)){document.documentElement.setAttribute("data-theme","light");}})();</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav class="nav-primary" aria-label="Hauptnavigation">
+        <a href="/" class="brand">
+          <img src="./assets/logo.svg" alt="">
+          <span>ENERGIE<span class="brand-accent">360</span></span>
+        </a>
+
+        <ul class="nav-links" data-nav-links>
+          <li><a href="/" class="nav-link"><span class="nav-idx">01</span>Startseite</a></li>
+          <li><a href="/services/energieausweis-wohngebaeude" class="nav-link"><span class="nav-idx">02</span>Services</a></li>
+          <li><a href="/galerie" class="nav-link"><span class="nav-idx">03</span>Galerie</a></li>
+          <li><a href="/kontakt" class="nav-link"><span class="nav-idx">04</span>Kontakt</a></li>
+          <li><a href="#bewertung" class="nav-link" data-open-review-modal><span class="nav-idx">05</span>Bewertung</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Farbschema wechseln" title="Light / Dark Mode"><svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg><svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></button>
+          <a href="/kontakt" class="btn btn-primary btn-sm">Erstberatung</a>
+          <button class="nav-toggle" type="button" data-nav-toggle aria-label="Menü öffnen" aria-expanded="false">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="7" x2="21" y2="7"></line>
+              <line x1="3" y1="17" x2="21" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <div class="nav-services-bar">
+      <div class="container nav-services-inner" role="navigation" aria-label="02. Services Navigation">
+        <span class="nav-services-label">02. Services</span>
+        <a href="/services/energieausweis-wohngebaeude" class="service-nav-link"><span class="s-num">01</span>Energieausweis Wohngebäude</a>
+        <a href="/services/individueller-sanierungsfahrplan" class="service-nav-link"><span class="s-num">02</span>Individueller Sanierungsfahrplan (iSFP)</a>
+        <a href="/services/foerdermittelberatung" class="service-nav-link"><span class="s-num">03</span>Fördermittelberatung</a>
+        <a href="/services/energetische-baubegleitung" class="service-nav-link"><span class="s-num">04</span>Energetische Baubegleitung</a>
+        <a href="/services/heizlastberechnung" class="service-nav-link"><span class="s-num">05</span>Heizlastberechnung</a>
+        <a href="/services/energetische-kaufberatung" class="service-nav-link"><span class="s-num">06</span>Energetische Kaufberatung</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Zertifizierte Energieeffizienz</span>
+          <h1 class="display-title">Zukunftssichere <span class="text-gradient">Gebäudeenergie</span>, präzise geplant.</h1>
+          <p class="lead" style="margin-top: 1.5rem;">
+            ENERGIE360 verbindet bauphysikalische Präzision mit maximaler Förderoptimierung — minimalistisch im Prozess, maximal in der Wirkung.
+          </p>
+          <div class="hero-actions">
+            <a href="/kontakt" class="btn btn-primary">Beratung anfragen</a>
+            <a href="/services/individueller-sanierungsfahrplan" class="btn btn-ghost">Leistungen entdecken</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-orbital"></div>
+          <div class="hero-core">
+            <div class="hero-core-value">360°</div>
+            <div class="hero-core-label">Effizienz-Analyse</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="metrics-grid reveal">
+        <div class="metric-item">
+          <div class="metric-value">bis 70 %</div>
+          <div class="metric-label">Staatliche KfW- &amp; BAFA-Förderquote</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">+5 %</div>
+          <div class="metric-label">Zusätzlicher iSFP-Sanierungsbonus</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">DIN 12831</div>
+          <div class="metric-label">Normgerechte Heizlast- &amp; Bilanzierung</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">100 %</div>
+          <div class="metric-label">Unabhängige &amp; digitale Beratung</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">02. Leistungsportfolio</span>
+            <h2 class="section-title">Sechs spezialisierte Services</h2>
+          </div>
+        </div>
+
+        <div class="carousel-3d-wrapper" id="services-carousel" tabindex="0" aria-label="3D Karussell unserer sechs Services">
+          <button class="carousel-btn carousel-btn-prev" type="button" aria-label="Vorheriger Service" title="Vorheriger Service">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+
+          <button class="carousel-btn carousel-btn-next" type="button" aria-label="Nächster Service" title="Nächster Service">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+
+          <div class="carousel-3d-stage">
+            <div class="carousel-3d-track">
+              <article class="service-card" data-index="0">
+                <div>
+                  <div class="card-index">01 / DOKUMENTATION</div>
+                  <h3 class="card-title">Energieausweis Wohngebäude</h3>
+                  <div class="service-card-img-wrap">
+                    <img src="./assets/services/documentation.png" alt="Energieausweis Wohngebäude Illustration" loading="lazy">
+                  </div>
+                </div>
+                <ul class="service-card-features">
+                  <li>GEG-konform &amp; DIBt-registriert</li>
+                  <li>Ausstellung in 2–5 Werktagen</li>
+                </ul>
+                <a href="/services/energieausweis-wohngebaeude" class="card-link">Details ansehen →</a>
+              </article>
+
+              <article class="service-card" data-index="1">
+                <div>
+                  <div class="card-index">02 / STRATEGIE</div>
+                  <h3 class="card-title">Individueller Sanierungsfahrplan (iSFP)</h3>
+                  <div class="service-card-img-wrap">
+                    <img src="./assets/services/strategie.png" alt="Individueller Sanierungsfahrplan Illustration" loading="lazy">
+                  </div>
+                </div>
+                <ul class="service-card-features">
+                  <li>+5 % Extra-Förderbonus</li>
+                  <li>15 Jahre modularer Plan</li>
+                </ul>
+                <a href="/services/individueller-sanierungsfahrplan" class="card-link">Details ansehen →</a>
+              </article>
+
+              <article class="service-card" data-index="2">
+                <div>
+                  <div class="card-index">03 / FINANZIERUNG</div>
+                  <h3 class="card-title">Fördermittelberatung</h3>
+                  <div class="service-card-img-wrap">
+                    <img src="./assets/services/finanz.png" alt="Fördermittelberatung Illustration" loading="lazy">
+                  </div>
+                </div>
+                <ul class="service-card-features">
+                  <li>Bis 70 % Heizungsförderung</li>
+                  <li>BzA &amp; BnD Nachweise inklusive</li>
+                </ul>
+                <a href="/services/foerdermittelberatung" class="card-link">Details ansehen →</a>
+              </article>
+
+              <article class="service-card" data-index="3">
+                <div>
+                  <div class="card-index">04 / QUALITÄT</div>
+                  <h3 class="card-title">Energetische Baubegleitung</h3>
+                  <div class="service-card-img-wrap">
+                    <img src="./assets/services/quality.png" alt="Energetische Baubegleitung Illustration" loading="lazy">
+                  </div>
+                </div>
+                <ul class="service-card-features">
+                  <li>50 % BEG-Zuschuss möglich</li>
+                  <li>Lückenlose Baudokumentation</li>
+                </ul>
+                <a href="/services/energetische-baubegleitung" class="card-link">Details ansehen →</a>
+              </article>
+
+              <article class="service-card" data-index="4">
+                <div>
+                  <div class="card-index">05 / SYSTEMTECHNIK</div>
+                  <h3 class="card-title">Heizlastberechnung</h3>
+                  <div class="service-card-img-wrap">
+                    <img src="./assets/services/system.png" alt="Heizlastberechnung Illustration" loading="lazy">
+                  </div>
+                </div>
+                <ul class="service-card-features">
+                  <li>Normgerecht nach DIN EN 12831</li>
+                  <li>Inkl. hydraulischem Abgleich</li>
+                </ul>
+                <a href="/services/heizlastberechnung" class="card-link">Details ansehen →</a>
+              </article>
+
+              <article class="service-card" data-index="5">
+                <div>
+                  <div class="card-index">06 / ANALYSE</div>
+                  <h3 class="card-title">Energetische Kaufberatung</h3>
+                  <div class="service-card-img-wrap">
+                    <img src="./assets/services/analyse.png" alt="Energetische Kaufberatung Illustration" loading="lazy">
+                  </div>
+                </div>
+                <ul class="service-card-features">
+                  <li>Prüfung der GEG-Pflichten</li>
+                  <li>Starke Verhandlungsbasis</li>
+                </ul>
+                <a href="/services/energetische-kaufberatung" class="card-link">Details ansehen →</a>
+              </article>
+            </div>
+          </div>
+
+          <div class="carousel-controls">
+            <div class="carousel-dots" role="tablist" aria-label="Service auswählen">
+              <button class="carousel-dot active" type="button" aria-label="Service 1"></button>
+              <button class="carousel-dot" type="button" aria-label="Service 2"></button>
+              <button class="carousel-dot" type="button" aria-label="Service 3"></button>
+              <button class="carousel-dot" type="button" aria-label="Service 4"></button>
+              <button class="carousel-dot" type="button" aria-label="Service 5"></button>
+              <button class="carousel-dot" type="button" aria-label="Service 6"></button>
+            </div>
+            <div class="carousel-hint">Klicken, ziehen oder scrollen zum Rotieren</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials-section section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Kundenstimmen</span>
+            <h2 class="section-title">Was unsere Kunden sagen</h2>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonials-marquee-outer">
+        <div class="testimonials-marquee-track">
+          <article class="testimonial-card">
+            <div>
+              <div class="rating-stars" aria-label="5 von 5 Sternen">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+              </div>
+              <p class="testimonial-text">»Dank des individuellen Sanierungsfahrplans von ENERGIE360 haben wir den +5 %-Förderbonus gesichert und unseren Heizbedarf um über 60 % gesenkt.«</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">MK</div>
+              <div class="author-info">
+                <h4>Markus K.</h4>
+                <p>Einfamilienhaus · iSFP</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="rating-stars" aria-label="5 von 5 Sternen">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+              </div>
+              <p class="testimonial-text">»Die raumweise Heizlastberechnung nach DIN EN 12831 war Gold wert — unsere Wärmepumpe läuft jetzt exakt dimensioniert und extrem sparsam.«</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">SL</div>
+              <div class="author-info">
+                <h4>Sabine L.</h4>
+                <p>Altbausanierung · Heizlast</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="rating-stars" aria-label="5 von 5 Sternen">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+              </div>
+              <p class="testimonial-text">»Vor dem Hauskauf hatten wir volle Kostentransparenz über GEG-Pflichten und Sanierungsbudget. Klare Empfehlung für die Kaufberatung!«</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">TW</div>
+              <div class="author-info">
+                <h4>Thomas W.</h4>
+                <p>Immobilienkauf · Kaufberatung</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <div>
+              <div class="rating-stars" aria-label="5 von 5 Sternen">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+              </div>
+              <p class="testimonial-text">»Reibungslose KfW- und BAFA-Antragstellung inklusive aller Nachweise. Innerhalb von 3 Tagen hatten wir zudem unseren Energieausweis.«</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">AR</div>
+              <div class="author-info">
+                <h4>Anna R.</h4>
+                <p>Mehrfamilienhaus · Förderung</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Duplicate set for seamless marquee loop -->
+          <article class="testimonial-card" aria-hidden="true">
+            <div>
+              <div class="rating-stars">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+              </div>
+              <p class="testimonial-text">»Dank des individuellen Sanierungsfahrplans von ENERGIE360 haben wir den +5 %-Förderbonus gesichert und unseren Heizbedarf um über 60 % gesenkt.«</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">MK</div>
+              <div class="author-info">
+                <h4>Markus K.</h4>
+                <p>Einfamilienhaus · iSFP</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card" aria-hidden="true">
+            <div>
+              <div class="rating-stars">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+              </div>
+              <p class="testimonial-text">»Die raumweise Heizlastberechnung nach DIN EN 12831 war Gold wert — unsere Wärmepumpe läuft jetzt exakt dimensioniert und extrem sparsam.«</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">SL</div>
+              <div class="author-info">
+                <h4>Sabine L.</h4>
+                <p>Altbausanierung · Heizlast</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card" aria-hidden="true">
+            <div>
+              <div class="rating-stars">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+              </div>
+              <p class="testimonial-text">»Vor dem Hauskauf hatten wir volle Kostentransparenz über GEG-Pflichten und Sanierungsbudget. Klare Empfehlung für die Kaufberatung!«</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">TW</div>
+              <div class="author-info">
+                <h4>Thomas W.</h4>
+                <p>Immobilienkauf · Kaufberatung</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card" aria-hidden="true">
+            <div>
+              <div class="rating-stars">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+              </div>
+              <p class="testimonial-text">»Reibungslose KfW- und BAFA-Antragstellung inklusive aller Nachweise. Innerhalb von 3 Tagen hatten wir zudem unseren Energieausweis.«</p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">AR</div>
+              <div class="author-info">
+                <h4>Anna R.</h4>
+                <p>Mehrfamilienhaus · Förderung</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-border">
+      <div class="container">
+        <span class="eyebrow">Methodik</span>
+        <h2 class="section-title" style="margin-bottom: 2.5rem;">In drei klaren Schritten zum Ziel</h2>
+
+        <div class="process-list">
+          <div class="process-step reveal">
+            <div class="process-step-num">SCHRITT 01</div>
+            <h3>Digitale Datenerfassung</h3>
+            <p>Bestandsaufnahme vor Ort oder digital anhand Ihrer Baupläne, Verbrauchsdaten und Gebäudehülle.</p>
+          </div>
+          <div class="process-step reveal">
+            <div class="process-step-num">SCHRITT 02</div>
+            <h3>Simulation &amp; Fördercheck</h3>
+            <p>Wir modellieren Einsparpotenziale, berechnen die exakte Heizlast und sichern die höchstmögliche Förderquote.</p>
+          </div>
+          <div class="process-step reveal">
+            <div class="process-step-num">SCHRITT 03</div>
+            <h3>Umsetzung &amp; Nachweis</h3>
+            <p>Klare Entscheidungsgrundlagen, rechtssichere Dokumente und auf Wunsch lückenlose Begleitung bis zur Auszahlung.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container">
+        <div class="cta-box reveal">
+          <div>
+            <span class="eyebrow" style="margin-bottom: 0.75rem;">Direkter Kontakt</span>
+            <h2 class="section-title">Bereit für Ihr Energieprojekt?</h2>
+            <p class="lead" style="margin-top: 0.65rem;">Sprechen Sie direkt mit uns über Ihr Gebäude — unverbindlich und präzise.</p>
+          </div>
+          <div style="display: flex; gap: 0.85rem; flex-wrap: wrap;">
+            <a href="/kontakt" class="btn btn-primary">Erstberatung vereinbaren</a>
+            <a href="mailto:info@energie360.de" class="btn btn-ghost">info@energie360.de</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="/" class="brand" style="margin-bottom: 1rem;">
+            <img src="../assets/logo.svg" alt="">
+            <span>ENERGIE<span class="brand-accent">360</span></span>
+          </a>
+          <p style="font-size: 0.88rem; color: var(--text-muted); max-width: 34ch;">
+            Minimalistische, datengestützte Energieberatung für zukunftsfähige Wohngebäude.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Navigation</div>
+          <ul class="footer-list">
+            <li><a href="/">Startseite</a></li>
+            <li><a href="/galerie">Galerie</a></li>
+            <li><a href="/kontakt">Kontakt</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">02. Services</div>
+          <ul class="footer-list">
+            <li><a href="/services/energieausweis-wohngebaeude">Energieausweis Wohngebäude</a></li>
+            <li><a href="/services/individueller-sanierungsfahrplan">Sanierungsfahrplan (iSFP)</a></li>
+            <li><a href="/services/foerdermittelberatung">Fördermittelberatung</a></li>
+            <li><a href="/services/energetische-baubegleitung">Energetische Baubegleitung</a></li>
+            <li><a href="/services/heizlastberechnung">Heizlastberechnung</a></li>
+            <li><a href="/services/energetische-kaufberatung">Energetische Kaufberatung</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Kontakt &amp; Rechtliches</div>
+          <ul class="footer-list">
+            <li><a href="mailto:info@energie360.de">info@energie360.de</a></li>
+            <li><a href="/impressum">Impressum</a></li>
+            <li><a href="/datenschutz">Datenschutz</a></li>
+            <li><a href="/agb">AGB</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 ENERGIE360. Alle Rechte vorbehalten.</span>
+        <span>info@energie360.de</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="review-modal-backdrop" id="review-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-review-title">
+    <div class="review-modal-container">
+      <button class="review-modal-close" id="review-modal-close" type="button" aria-label="Schließen">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="review-cta-card" id="bewertung-card">
+        <div class="cta-card-header">
+          <div class="google-logo-badge" aria-label="Google Bewertung">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4" />
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853" />
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05" />
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335" />
+            </svg>
+            <span>Google Bewertung</span>
+          </div>
+          <h2 id="modal-review-title">Jetzt Bewertung hinterlassen</h2>
+          <p>Ihre Erfahrung zählt — helfen Sie uns und anderen Kunden mit einer ehrlichen Bewertung.</p>
+        </div>
+
+        <div class="cta-card-body">
+          <p class="star-rating-label">Wie viele Sterne verdienen wir?</p>
+          <div class="interactive-stars" id="star-rating" role="group" aria-label="Bewertung auswählen">
+            <button class="star-btn" type="button" data-value="1" aria-label="1 Stern"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg></button>
+            <button class="star-btn" type="button" data-value="2" aria-label="2 Sterne"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg></button>
+            <button class="star-btn" type="button" data-value="3" aria-label="3 Sterne"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg></button>
+            <button class="star-btn" type="button" data-value="4" aria-label="4 Sterne"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg></button>
+            <button class="star-btn" type="button" data-value="5" aria-label="5 Sterne"><svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg></button>
+          </div>
+          <p class="star-rating-feedback" id="star-feedback" aria-live="polite">Wählen Sie Ihre Bewertung ↑</p>
+
+          <div class="divider-text"><span>dann direkt zur Bewertung</span></div>
+
+          <a id="btn-google-review" href="https://g.page/r/CZKl9BYEXlB6EBI/review" target="_blank" rel="noopener noreferrer" class="btn-google-review" aria-label="Google Bewertung für ENERGIE360 schreiben (öffnet in neuem Tab)">
+            Bewertung auf Google schreiben
+          </a>
+
+          <div class="trust-row" role="note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+              <path d="M22 4 12 14.01l-3-3" />
+            </svg>
+            <span>100% sicher · Öffnet Google in neuem Tab</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/client/main.ts"></script>
+</body>
+</html>

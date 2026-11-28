@@ -1,0 +1,19 @@
+{
+  "name": "energie360",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ENERGIE360 – Minimalistische & futuristische Webseite für Energieberatung (Serverless / Netlify + EmailJS)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@emailjs/browser": "^4.4.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^6.0.0"
+  }
+}

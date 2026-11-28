@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+        xmlns="http://www.w3.org/2000/svg"
+        class="brand-mark"
+        width="36"
+        height="36"
+        viewBox="0 0 36 36"
+        fill="none"
+        aria-hidden="true"
+>
+    <circle
+            cx="18"
+            cy="18"
+            r="15"
+            stroke="#7656F6"
+            stroke-width="1.75"
+            stroke-dasharray="72 18"
+    />
+    <circle
+            cx="18"
+            cy="18"
+            r="8.5"
+            stroke="#B49BFF"
+            stroke-width="1.4"
+    />
+    <circle
+            cx="18"
+            cy="18"
+            r="2.5"
+            fill="#F7F6FC"
+    />
+</svg>
