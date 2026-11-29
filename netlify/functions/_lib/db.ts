@@ -1,4 +1,7 @@
-import { createClient, type Client } from '@libsql/client';
+// Turso wird aus Netlify Functions ausschließlich über das Netzwerk angesprochen.
+// Der Web-Client vermeidet die native SQLite-Abhängigkeit, die im Function-Bundle
+// sonst als @libsql/linux-x64-gnu zur Laufzeit fehlen kann.
+import { createClient, type Client } from '@libsql/client/web';
 import { hashPassword, validateStrongPassword } from './auth';
 
 let clientInstance: Client | null = null;
