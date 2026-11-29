@@ -10,9 +10,11 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@emailjs/browser": "^4.4.1"
+    "@emailjs/browser": "^4.4.1",
+    "@libsql/client": "^0.18.0"
   },
   "devDependencies": {
+    "@netlify/functions": "^6.1.2",
     "@types/node": "^22.10.0",
     "typescript": "^5.9.3",
     "vite": "^6.0.0"

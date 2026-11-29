@@ -2,6 +2,16 @@
   publish = "dist"
   command = "npm run build"
 
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# API Proxy zu Netlify Functions
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+
 # Redirect www to apex domain https://energie360.de
 [[redirects]]
   from = "https://www.energie360.de/*"
