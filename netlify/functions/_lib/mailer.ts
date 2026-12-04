@@ -8,7 +8,7 @@ export async function sendPasswordResetEmail(
   resetUrl: string
 ): Promise<SendResetEmailResult> {
   const resendKey = process.env.RESEND_API_KEY?.trim();
-  const resendFrom = process.env.RESEND_FROM_EMAIL?.trim() || 'ENERGIE360 <onboarding@resend.dev>';
+  const resendFrom = process.env.RESEND_FROM_EMAIL?.trim() || 'PROENERGIE360 <onboarding@resend.dev>';
 
   if (resendKey) {
     const res = await fetch('https://api.resend.com/emails', {
@@ -20,11 +20,11 @@ export async function sendPasswordResetEmail(
       body: JSON.stringify({
         from: resendFrom,
         to: [recipientEmail],
-        subject: 'ENERGIE360 Admin: Passwort zurücksetzen',
+        subject: 'PROENERGIE360 Admin: Passwort zurücksetzen',
         html: `
           <div style="font-family: Arial, sans-serif; line-height: 1.6; color: #100F24;">
             <h2>Passwort zurücksetzen</h2>
-            <p>Für Ihren ENERGIE360 Admin-Zugang wurde ein Link zum Zurücksetzen des Passworts angefordert.</p>
+            <p>Für Ihren PROENERGIE360 Admin-Zugang wurde ein Link zum Zurücksetzen des Passworts angefordert.</p>
             <p>
               <a href="${resetUrl}" style="display:inline-block;padding:12px 20px;background:#7656F6;color:#ffffff;text-decoration:none;border-radius:8px;font-weight:600;">
                 Neues Passwort festlegen

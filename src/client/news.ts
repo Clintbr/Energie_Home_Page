@@ -1,4 +1,4 @@
-import { escapeHtml } from './utils';
+import { escapeHtml, parseCategories } from './utils';
 
 interface NewsArticle {
   id: number;
@@ -52,13 +52,15 @@ function initNewsPage(): void {
     const imgMarkup = article.image_url
       ? `<div class="news-modal-image"><img src="${escapeHtml(article.image_url)}" alt="${escapeHtml(article.title)}"></div>`
       : '';
-    const category = escapeHtml(article.category || 'Energieberatung');
+    const categoryBadges = parseCategories(article.category)
+      .map((cat) => `<span class="news-category-badge">${escapeHtml(cat)}</span>`)
+      .join('');
     const dateLabel = formatDate(article.published_at || article.created_at);
 
     modalBody!.innerHTML = `
       ${imgMarkup}
       <div class="news-modal-meta">
-        <span class="news-category-badge">${category}</span>
+        ${categoryBadges}
         <span class="news-date">${escapeHtml(dateLabel)}</span>
       </div>
       <h2 id="news-modal-title" class="news-modal-title">${escapeHtml(article.title)}</h2>
@@ -101,7 +103,7 @@ function initNewsPage(): void {
 
   function renderCategoryButtons(): void {
     const categories = Array.from(
-      new Set(allArticles.map((a) => (a.category || 'Energieberatung').trim()).filter(Boolean))
+      new Set(allArticles.flatMap((a) => parseCategories(a.category)))
     );
 
     filterContainer!.innerHTML = `
@@ -125,15 +127,15 @@ function initNewsPage(): void {
 
   function renderCards(): void {
     const filtered = allArticles.filter((article) => {
-      const cat = (article.category || 'Energieberatung').trim();
-      const matchesCat = activeCategory === 'all' || cat === activeCategory;
+      const cats = parseCategories(article.category);
+      const matchesCat = activeCategory === 'all' || cats.includes(activeCategory);
       const q = searchQuery.toLowerCase();
       const matchesQuery =
         !q ||
         article.title.toLowerCase().includes(q) ||
         (article.excerpt || '').toLowerCase().includes(q) ||
         article.content.toLowerCase().includes(q) ||
-        cat.toLowerCase().includes(q);
+        cats.some((cat) => cat.toLowerCase().includes(q));
       return matchesCat && matchesQuery;
     });
 
@@ -141,7 +143,7 @@ function initNewsPage(): void {
       grid!.innerHTML = `
         <div class="news-empty">
           <h3>Noch keine passenden Beiträge</h3>
-          <p>Aktuell liegen für diese Auswahl keine veröffentlichten News vor.</p>
+          <p>Aktuell liegen für diese Auswahl keine veröffentlichten Beiträge vor.</p>
         </div>
       `;
       return;
@@ -149,7 +151,9 @@ function initNewsPage(): void {
 
     grid!.innerHTML = filtered
       .map((article) => {
-        const category = escapeHtml(article.category || 'Energieberatung');
+        const categoryBadges = parseCategories(article.category)
+          .map((cat) => `<span class="news-category-badge">${escapeHtml(cat)}</span>`)
+          .join('');
         const dateLabel = escapeHtml(formatDate(article.published_at || article.created_at));
         const excerptText =
           article.excerpt?.trim() ||
@@ -157,14 +161,14 @@ function initNewsPage(): void {
 
         const media = article.image_url
           ? `<div class="news-card-media"><img src="${escapeHtml(article.image_url)}" alt="${escapeHtml(article.title)}" loading="lazy"></div>`
-          : `<div class="news-card-media news-card-media--placeholder"><span>ENERGIE360</span></div>`;
+          : `<div class="news-card-media news-card-media--placeholder"><span>PROENERGIE360</span></div>`;
 
         return `
           <article class="news-card" data-slug="${escapeHtml(article.slug)}">
             ${media}
             <div class="news-card-body">
               <div class="news-card-meta">
-                <span class="news-category-badge">${category}</span>
+                ${categoryBadges}
                 <span class="news-date">${dateLabel}</span>
               </div>
               <h2 class="news-card-title">${escapeHtml(article.title)}</h2>

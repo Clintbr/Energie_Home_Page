@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+
 <svg
         xmlns="http://www.w3.org/2000/svg"
         class="brand-mark"
@@ -23,10 +23,14 @@
             stroke="#B49BFF"
             stroke-width="1.4"
     />
-    <circle
-            cx="18"
-            cy="18"
-            r="2.5"
-            fill="#F7F6FC"
-    />
+    <text
+            x="18"
+            y="18"
+            text-anchor="middle"
+            dominant-baseline="central"
+            font-family="Arial, sans-serif"
+            font-size="12"
+            font-weight="700"
+            fill="#7656F6"
+    >P</text>
 </svg>

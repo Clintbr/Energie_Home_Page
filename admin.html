@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>Admin Dashboard | ENERGIE360</title>
+  <title>Admin Dashboard | PROENERGIE360</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -20,21 +20,21 @@
       <nav class="nav-primary" aria-label="Hauptnavigation">
         <a href="/" class="brand">
           <img src="./assets/logo.svg" alt="">
-          <span>ENERGIE<span class="brand-accent">360</span></span>
+          <span>PROENERGIE<span class="brand-accent">360</span></span>
         </a>
 
         <ul class="nav-links" data-nav-links>
-          <li><a href="/" class="nav-link"><span class="nav-idx">01</span>Startseite</a></li>
-          <li><a href="/services/energieausweis-wohngebaeude" class="nav-link"><span class="nav-idx">02</span>Services</a></li>
-          <li><a href="/galerie" class="nav-link"><span class="nav-idx">03</span>Galerie</a></li>
-          <li><a href="/news" class="nav-link"><span class="nav-idx">04</span>News</a></li>
-          <li><a href="/kontakt" class="nav-link"><span class="nav-idx">05</span>Kontakt</a></li>
-          <li><a href="/#bewertung" class="nav-link"><span class="nav-idx">06</span>Bewertung</a></li>
+          <li><a href="/" class="nav-link">Startseite</a></li>
+          <li><a href="/services/energieausweis-wohngebaeude" class="nav-link">Dienstleistungen</a></li>
+          <li><a href="/galerie" class="nav-link">Galerie</a></li>
+          <li><a href="/news" class="nav-link">Wissen</a></li>
+          <li><a href="/kontakt" class="nav-link">Kontakt</a></li>
+          <li><a href="/#bewertung" class="nav-link">Bewertung</a></li>
         </ul>
 
         <div class="nav-actions">
           <button class="theme-toggle" type="button" data-theme-toggle aria-label="Farbschema wechseln" title="Light / Dark Mode"><svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg><svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></button>
-          <a href="/news" class="btn btn-ghost btn-sm">Zur News-Seite</a>
+          <a href="/news" class="btn btn-ghost btn-sm">Zur Wissen-Seite</a>
           <button class="nav-toggle" type="button" data-nav-toggle aria-label="Menü öffnen" aria-expanded="false">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <line x1="3" y1="7" x2="21" y2="7"></line>
@@ -158,7 +158,7 @@
       <section id="admin-dashboard-view" class="admin-dashboard" hidden>
         <div class="admin-topbar">
           <div>
-            <span class="eyebrow">News Verwaltung</span>
+            <span class="eyebrow">Wissen Verwaltung</span>
             <h1 class="page-title" style="font-size: clamp(1.7rem, 3vw, 2.3rem);">Admin Dashboard</h1>
             <p class="admin-user-badge">Angemeldet als <strong id="admin-current-email"></strong></p>
           </div>
@@ -188,8 +188,8 @@
 
         <div class="admin-list-panel">
           <div class="admin-list-header">
-            <h2>Alle News-Beiträge</h2>
-            <a href="/news" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">Öffentliche News-Seite öffnen</a>
+            <h2>Alle Wissen-Beiträge</h2>
+            <a href="/news" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">Öffentliche Wissen-Seite öffnen</a>
           </div>
           <div id="admin-news-list" class="admin-news-list"></div>
         </div>
@@ -206,7 +206,7 @@
           <line x1="6" y1="6" x2="18" y2="18"></line>
         </svg>
       </button>
-      <h2 id="editor-modal-title" style="margin-bottom: 1.25rem;">Neuer News-Beitrag</h2>
+      <h2 id="editor-modal-title" style="margin-bottom: 1.25rem;">Neuer Wissen-Beitrag</h2>
       <form id="article-editor-form" class="admin-form" novalidate>
         <input type="hidden" id="article-id">
         <div class="form-row">
@@ -220,17 +220,18 @@
           </div>
         </div>
 
-        <div class="form-row">
-          <div class="field">
-            <label for="article-category">Kategorie</label>
-            <select id="article-category">
-              <option value="Förderung">Förderung</option>
-              <option value="Sanierung">Sanierung</option>
-              <option value="Heiztechnik">Heiztechnik</option>
-              <option value="Gesetzgebung">Gesetzgebung</option>
-              <option value="Energieberatung">Energieberatung</option>
-            </select>
+        <div class="field">
+          <label>Kategorien * (Mehrfachauswahl möglich)</label>
+          <div id="article-categories" class="category-checkbox-group" role="group" aria-label="Kategorien auswählen">
+            <label class="category-chip"><input type="checkbox" name="article-category" value="Förderung"><span>Förderung</span></label>
+            <label class="category-chip"><input type="checkbox" name="article-category" value="Sanierung"><span>Sanierung</span></label>
+            <label class="category-chip"><input type="checkbox" name="article-category" value="Heiztechnik"><span>Heiztechnik</span></label>
+            <label class="category-chip"><input type="checkbox" name="article-category" value="Gesetzgebung"><span>Gesetzgebung</span></label>
+            <label class="category-chip"><input type="checkbox" name="article-category" value="Energieberatung"><span>Energieberatung</span></label>
           </div>
+        </div>
+
+        <div class="form-row">
           <div class="field">
             <label for="article-status">Status</label>
             <select id="article-status">
@@ -238,11 +239,10 @@
               <option value="published">Veröffentlicht</option>
             </select>
           </div>
-        </div>
-
-        <div class="field">
-          <label for="article-image-url">Bild-URL (optional)</label>
-          <input id="article-image-url" type="text" placeholder="/assets/services/finanz.png oder https://...">
+          <div class="field">
+            <label for="article-image-url">Bild-URL (optional)</label>
+            <input id="article-image-url" type="text" placeholder="/assets/services/finanz.png oder https://...">
+          </div>
         </div>
 
         <div class="field">
@@ -253,6 +253,7 @@
         <div class="field">
           <label for="article-content">Volltext *</label>
           <textarea id="article-content" rows="8" required placeholder="Inhalt des Beitrags (Absätze mit Leerzeile trennen)..."></textarea>
+          <p class="file-upload-hint">Tipp: Mit Enter speichern, mit Shift + Enter Zeilenumbruch einfügen.</p>
         </div>
 
         <div id="editor-status" class="form-status" role="status" aria-live="polite"></div>

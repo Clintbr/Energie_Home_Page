@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kontakt | ENERGIE360</title>
-  <meta name="description" content="Kontaktieren Sie ENERGIE360 unter info@energie360.de für eine unverbindliche Erstberatung.">
+  <title>Kontakt | PROENERGIE360</title>
+  <meta name="description" content="Kontaktieren Sie PROENERGIE360 unter info@proenergie360.de für eine unverbindliche Erstberatung.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -20,16 +20,16 @@
       <nav class="nav-primary" aria-label="Hauptnavigation">
         <a href="/" class="brand">
           <img src="./assets/logo.svg" alt="">
-          <span>ENERGIE<span class="brand-accent">360</span></span>
+          <span>PROENERGIE<span class="brand-accent">360</span></span>
         </a>
 
         <ul class="nav-links" data-nav-links>
-          <li><a href="/" class="nav-link"><span class="nav-idx">01</span>Startseite</a></li>
-          <li><a href="/services/energieausweis-wohngebaeude" class="nav-link"><span class="nav-idx">02</span>Services</a></li>
-          <li><a href="/galerie" class="nav-link"><span class="nav-idx">03</span>Galerie</a></li>
-          <li><a href="/news" class="nav-link"><span class="nav-idx">04</span>News</a></li>
-          <li><a href="/kontakt" class="nav-link"><span class="nav-idx">05</span>Kontakt</a></li>
-          <li><a href="/#bewertung" class="nav-link"><span class="nav-idx">06</span>Bewertung</a></li>
+          <li><a href="/" class="nav-link">Startseite</a></li>
+          <li><a href="/services/energieausweis-wohngebaeude" class="nav-link">Dienstleistungen</a></li>
+          <li><a href="/galerie" class="nav-link">Galerie</a></li>
+          <li><a href="/news" class="nav-link">Wissen</a></li>
+          <li><a href="/kontakt" class="nav-link">Kontakt</a></li>
+          <li><a href="/#bewertung" class="nav-link">Bewertung</a></li>
         </ul>
 
         <div class="nav-actions">
@@ -44,24 +44,12 @@
         </div>
       </nav>
     </div>
-
-    <div class="nav-services-bar">
-      <div class="container nav-services-inner" role="navigation" aria-label="02. Services Navigation">
-        <span class="nav-services-label">02. Services</span>
-        <a href="/services/energieausweis-wohngebaeude" class="service-nav-link"><span class="s-num">01</span>Energieausweis Wohngebäude</a>
-        <a href="/services/individueller-sanierungsfahrplan" class="service-nav-link"><span class="s-num">02</span>Individueller Sanierungsfahrplan (iSFP)</a>
-        <a href="/services/foerdermittelberatung" class="service-nav-link"><span class="s-num">03</span>Fördermittelberatung</a>
-        <a href="/services/energetische-baubegleitung" class="service-nav-link"><span class="s-num">04</span>Energetische Baubegleitung</a>
-        <a href="/services/heizlastberechnung" class="service-nav-link"><span class="s-num">05</span>Heizlastberechnung</a>
-        <a href="/services/energetische-kaufberatung" class="service-nav-link"><span class="s-num">06</span>Energetische Kaufberatung</a>
-      </div>
-    </div>
   </header>
 
   <main>
     <section class="service-hero">
       <div class="container">
-        <span class="eyebrow">04 / Kontakt</span>
+        <span class="eyebrow">Kontakt</span>
         <h1 class="page-title">Starten wir Ihr <span class="text-gradient">Energieprojekt</span></h1>
         <p class="lead" style="margin-top: 1.25rem;">
           Senden Sie uns Ihre Eckdaten. Wir melden uns innerhalb von 24 Stunden mit einer ersten Einschätzung.
@@ -74,7 +62,7 @@
         <aside class="contact-info-card reveal">
           <div>
             <div class="contact-detail-label">E-Mail</div>
-            <div class="contact-detail-val"><a href="mailto:info@energie360.de">info@energie360.de</a></div>
+            <div class="contact-detail-val"><a href="mailto:info@proenergie360.de">info@proenergie360.de</a></div>
           </div>
           <div>
             <div class="contact-detail-label">Erreichbarkeit</div>
@@ -82,7 +70,7 @@
           </div>
           <div>
             <div class="contact-detail-label">Einsatzgebiet</div>
-            <div class="contact-detail-val">Bundesweit (digital &amp; vor Ort)</div>
+            <div class="contact-detail-val">Landesweit in Baden-Württemberg (digital &amp; vor Ort)</div>
           </div>
           <div>
             <div class="contact-detail-label">Zertifizierung</div>
@@ -91,38 +79,80 @@
         </aside>
 
         <form class="contact-form reveal" data-contact-form novalidate>
+          <input type="hidden" name="name" value="">
+          <input type="hidden" name="from_name" value="">
+          <input type="hidden" name="reply_to" value="">
+          <input type="hidden" name="address" value="">
+          <input type="hidden" name="to_email" value="info@proenergie360.de">
+
           <div class="form-row">
             <div class="field">
-              <label for="name">Name *</label>
-              <input id="name" name="name" type="text" placeholder="Ihr vollständiger Name" required>
+              <label for="firstName">Vorname *</label>
+              <input id="firstName" name="firstName" type="text" placeholder="Ihr Vorname" autocomplete="given-name" required>
             </div>
             <div class="field">
-              <label for="email">E-Mail *</label>
-              <input id="email" name="email" type="email" placeholder="name@beispiel.de" required>
+              <label for="lastName">Nachname *</label>
+              <input id="lastName" name="lastName" type="text" placeholder="Ihr Nachname" autocomplete="family-name" required>
             </div>
           </div>
 
           <div class="form-row">
             <div class="field">
-              <label for="phone">Telefon (optional)</label>
-              <input id="phone" name="phone" type="tel" placeholder="+49 ...">
+              <label for="email">E-Mail *</label>
+              <input id="email" name="email" type="email" placeholder="name@beispiel.de" autocomplete="email" required>
             </div>
             <div class="field">
-              <label for="service">Gewünschter Service</label>
-              <select id="service" name="service">
-                <option value="Energieausweis Wohngebäude">01. Energieausweis Wohngebäude</option>
-                <option value="Individueller Sanierungsfahrplan (iSFP)">02. Individueller Sanierungsfahrplan (iSFP)</option>
-                <option value="Fördermittelberatung">03. Fördermittelberatung</option>
-                <option value="Energetische Baubegleitung">04. Energetische Baubegleitung</option>
-                <option value="Heizlastberechnung">05. Heizlastberechnung</option>
-                <option value="Energetische Kaufberatung">06. Energetische Kaufberatung</option>
-              </select>
+              <label for="phone">Telefon (optional)</label>
+              <input id="phone" name="phone" type="tel" placeholder="+49 ..." autocomplete="tel">
             </div>
+          </div>
+
+          <div class="form-row form-row--address-street">
+            <div class="field">
+              <label for="street">Anschrift *</label>
+              <input id="street" name="street" type="text" placeholder="Straße" autocomplete="address-line1" required>
+            </div>
+            <div class="field">
+              <label for="houseNumber">Hausnr. *</label>
+              <input id="houseNumber" name="houseNumber" type="text" placeholder="z. B. 12a" required>
+            </div>
+          </div>
+
+          <div class="form-row form-row--address-city">
+            <div class="field">
+              <label for="postalCode">PLZ *</label>
+              <input id="postalCode" name="postalCode" type="text" inputmode="numeric" maxlength="5" placeholder="70173" autocomplete="postal-code" required>
+            </div>
+            <div class="field">
+              <label for="city">Stadt *</label>
+              <input id="city" name="city" type="text" placeholder="z. B. Stuttgart" autocomplete="address-level2" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="service">Gewünschter Service</label>
+            <select id="service" name="service">
+              <option value="Energieausweis Wohngebäude">Energieausweis Wohngebäude</option>
+              <option value="Individueller Sanierungsfahrplan (iSFP)">Individueller Sanierungsfahrplan (iSFP)</option>
+              <option value="Fördermittelberatung">Fördermittelberatung</option>
+              <option value="Energetische Baubegleitung">Energetische Baubegleitung</option>
+              <option value="Heizlastberechnung">Heizlastberechnung</option>
+              <option value="Energetische Kaufberatung">Energetische Kaufberatung</option>
+            </select>
           </div>
 
           <div class="field">
             <label for="message">Nachricht *</label>
             <textarea id="message" name="message" rows="5" placeholder="Kurze Beschreibung Ihres Gebäudes (Baujahr, Wohnfläche, Vorhaben)..." required></textarea>
+          </div>
+
+          <div class="field">
+            <label for="attachments">Anhänge (optional)</label>
+            <div class="file-upload-box">
+              <input id="attachments" name="attachments" type="file" accept="image/*,.pdf,application/pdf" multiple class="file-upload-input">
+              <p class="file-upload-hint">Optional: Maximal 2 Dateien (Bilder oder PDF, je max. 2 MB).</p>
+            </div>
+            <ul id="attachment-list" class="attachment-list" aria-live="polite"></ul>
           </div>
 
           <div class="form-status" data-form-status role="status" aria-live="polite"></div>
@@ -141,10 +171,10 @@
         <div>
           <a href="/" class="brand" style="margin-bottom: 1rem;">
             <img src="./assets/logo.svg" alt="">
-            <span>ENERGIE<span class="brand-accent">360</span></span>
+            <span>PROENERGIE<span class="brand-accent">360</span></span>
           </a>
           <p style="font-size: 0.88rem; color: var(--text-muted); max-width: 34ch;">
-            Unabhängige Energieberatung für Wohngebäude.
+            Unabhängige Energieberatung für Wohngebäude in Baden-Württemberg.
           </p>
         </div>
         <div>
@@ -152,12 +182,12 @@
           <ul class="footer-list">
             <li><a href="/">Startseite</a></li>
             <li><a href="/galerie">Galerie</a></li>
-            <li><a href="/news">News</a></li>
+            <li><a href="/news">Wissen</a></li>
             <li><a href="/kontakt">Kontakt</a></li>
           </ul>
         </div>
         <div>
-          <div class="footer-heading">02. Services</div>
+          <div class="footer-heading">Dienstleistungen</div>
           <ul class="footer-list">
             <li><a href="/services/energieausweis-wohngebaeude">Energieausweis Wohngebäude</a></li>
             <li><a href="/services/individueller-sanierungsfahrplan">Sanierungsfahrplan (iSFP)</a></li>
@@ -170,7 +200,7 @@
         <div>
           <div class="footer-heading">Kontakt &amp; Rechtliches</div>
           <ul class="footer-list">
-            <li><a href="mailto:info@energie360.de">info@energie360.de</a></li>
+            <li><a href="mailto:info@proenergie360.de">info@proenergie360.de</a></li>
             <li><a href="/impressum">Impressum</a></li>
             <li><a href="/datenschutz">Datenschutz</a></li>
             <li><a href="/agb">AGB</a></li>
@@ -178,8 +208,8 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 ENERGIE360. Alle Rechte vorbehalten.</span>
-        <span>info@energie360.de</span>
+        <span>© 2026 PROENERGIE360. Alle Rechte vorbehalten.</span>
+        <span>info@proenergie360.de</span>
       </div>
     </div>
   </footer>

@@ -1,9 +1,9 @@
 {
-  "name": "energie360",
+  "name": "proenergie360",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "ENERGIE360 – Minimalistische & futuristische Webseite für Energieberatung (Serverless / Netlify + EmailJS)",
+  "description": "PROENERGIE360 – Minimalistische & futuristische Webseite für Energieberatung in Baden-Württemberg (Serverless / Netlify + EmailJS)",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",

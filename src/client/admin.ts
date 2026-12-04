@@ -1,4 +1,4 @@
-import { escapeHtml } from './utils';
+import { escapeHtml, parseCategories } from './utils';
 
 interface AdminUser {
   id: number;
@@ -124,7 +124,9 @@ function initAdminDashboard(): void {
     const idInput = document.getElementById('article-id') as HTMLInputElement;
     const titleInput = document.getElementById('article-title') as HTMLInputElement;
     const slugInput = document.getElementById('article-slug') as HTMLInputElement;
-    const categoryInput = document.getElementById('article-category') as HTMLSelectElement;
+    const categoryInputs = Array.from(
+      editorForm.querySelectorAll<HTMLInputElement>('input[name="article-category"]')
+    );
     const statusInput = document.getElementById('article-status') as HTMLSelectElement;
     const imageInput = document.getElementById('article-image-url') as HTMLInputElement;
     const excerptInput = document.getElementById('article-excerpt') as HTMLTextAreaElement;
@@ -135,16 +137,21 @@ function initAdminDashboard(): void {
       idInput.value = String(item.id);
       titleInput.value = item.title;
       slugInput.value = item.slug;
-      categoryInput.value = item.category || 'Energieberatung';
+      const selectedCats = parseCategories(item.category);
+      categoryInputs.forEach((cb) => {
+        cb.checked = selectedCats.includes(cb.value);
+      });
       statusInput.value = item.status;
       imageInput.value = item.image_url || '';
       excerptInput.value = item.excerpt || '';
       contentInput.value = item.content;
     } else {
-      if (editorTitleHeading) editorTitleHeading.textContent = 'Neuer News-Beitrag';
+      if (editorTitleHeading) editorTitleHeading.textContent = 'Neuer Wissen-Beitrag';
       editorForm.reset();
       idInput.value = '';
-      categoryInput.value = 'Förderung';
+      categoryInputs.forEach((cb) => {
+        cb.checked = cb.value === 'Förderung';
+      });
       statusInput.value = 'published';
     }
 
@@ -188,7 +195,7 @@ function initAdminDashboard(): void {
     if (articles.length === 0) {
       newsListEl.innerHTML = `
         <div class="news-empty">
-          <h3>Noch keine News vorhanden</h3>
+          <h3>Noch keine Wissen-Beiträge vorhanden</h3>
           <p>Klicken Sie auf „+ Neuer Beitrag“, um Ihren ersten Artikel zu erstellen.</p>
         </div>
       `;
@@ -202,12 +209,16 @@ function initAdminDashboard(): void {
           ? '<span class="admin-badge admin-badge--published">Veröffentlicht</span>'
           : '<span class="admin-badge admin-badge--draft">Entwurf</span>';
 
+        const categoryBadges = parseCategories(item.category)
+          .map((cat) => `<span class="news-category-badge">${escapeHtml(cat)}</span>`)
+          .join('');
+
         return `
           <div class="admin-news-row" data-id="${item.id}">
             <div class="admin-news-info">
               <div class="admin-news-meta">
                 ${statusBadge}
-                <span class="news-category-badge">${escapeHtml(item.category || 'Energieberatung')}</span>
+                ${categoryBadges}
                 <span class="news-date">${escapeHtml(formatDateTime(item.published_at || item.updated_at))}</span>
               </div>
               <h3>${escapeHtml(item.title)}</h3>
@@ -430,16 +441,34 @@ function initAdminDashboard(): void {
     history.replaceState(null, '', '/admin');
   });
 
+  editorModal?.addEventListener('keydown', (e: KeyboardEvent) => {
+    if (!editorModal.classList.contains('active')) return;
+    if (e.key !== 'Enter' || e.shiftKey || e.isComposing) return;
+    const target = e.target as HTMLElement | null;
+    if (target?.closest('#btn-editor-cancel, #editor-modal-close')) return;
+    e.preventDefault();
+    editorForm?.requestSubmit();
+  });
+
   editorForm?.addEventListener('submit', async (e) => {
     e.preventDefault();
     setStatus(editorStatus, 'clear');
+
+    const selectedCategories = Array.from(
+      editorForm.querySelectorAll<HTMLInputElement>('input[name="article-category"]:checked')
+    ).map((cb) => cb.value.trim());
+
+    if (selectedCategories.length === 0) {
+      setStatus(editorStatus, 'error', 'Bitte mindestens eine Kategorie auswählen.');
+      return;
+    }
 
     const idVal = (document.getElementById('article-id') as HTMLInputElement).value.trim();
     const payload = {
       id: idVal ? Number(idVal) : undefined,
       title: (document.getElementById('article-title') as HTMLInputElement).value.trim(),
       slug: (document.getElementById('article-slug') as HTMLInputElement).value.trim(),
-      category: (document.getElementById('article-category') as HTMLSelectElement).value,
+      category: selectedCategories.join(', '),
       status: (document.getElementById('article-status') as HTMLSelectElement).value as 'draft' | 'published',
       image_url: (document.getElementById('article-image-url') as HTMLInputElement).value.trim(),
       excerpt: (document.getElementById('article-excerpt') as HTMLTextAreaElement).value.trim(),

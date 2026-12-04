@@ -27,7 +27,7 @@ function resolveOrigin(headers: Record<string, string | undefined>): string {
   const siteUrl = process.env.URL?.trim();
   if (siteUrl) return siteUrl.replace(/\/+$/, '');
   const proto = headers['x-forwarded-proto'] || 'https';
-  const host = headers['x-forwarded-host'] || headers.host || 'energie360.de';
+  const host = headers['x-forwarded-host'] || headers.host || 'proenergie360.de';
   return `${proto}://${host}`;
 }
 

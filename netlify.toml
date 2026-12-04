@@ -12,22 +12,22 @@
   to = "/.netlify/functions/:splat"
   status = 200
 
-# Redirect www to apex domain https://energie360.de
+# Redirect www to apex domain https://proenergie360.de
 [[redirects]]
-  from = "https://www.energie360.de/*"
-  to = "https://energie360.de/:splat"
+  from = "https://www.proenergie360.de/*"
+  to = "https://proenergie360.de/:splat"
   status = 301
   force = true
 
 [[redirects]]
-  from = "http://www.energie360.de/*"
-  to = "https://energie360.de/:splat"
+  from = "http://www.proenergie360.de/*"
+  to = "https://proenergie360.de/:splat"
   status = 301
   force = true
 
 [[redirects]]
-  from = "http://energie360.de/*"
-  to = "https://energie360.de/:splat"
+  from = "http://proenergie360.de/*"
+  to = "https://proenergie360.de/:splat"
   status = 301
   force = true
 

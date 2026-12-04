@@ -48,6 +48,6 @@ export const handler: Handler = async (event) => {
     return jsonResponse(200, { items: result.rows });
   } catch (error) {
     console.error('[GET /api/news] Fehler:', error);
-    return jsonResponse(500, { error: 'News konnten nicht geladen werden.' });
+    return jsonResponse(500, { error: 'Beiträge konnten nicht geladen werden.' });
   }
 };
